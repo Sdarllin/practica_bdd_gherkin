@@ -1,5 +1,8 @@
 # Pruebas BDD con Gherkin
 
+## Archivos del proyecto
+* [Ver archivo Gherkin (`features/agendar_cita.feature`)](./features/agendar_cita.feature)
+
 ## Descripción General
 Este repositorio contiene la especificación de pruebas basadas en comportamiento (**BDD - Behavior Driven Development**) utilizando el lenguaje **Gherkin** para validar la funcionalidad principal de la aplicación web **SaludYa**, una plataforma de reservas de citas médicas en línea.
 
